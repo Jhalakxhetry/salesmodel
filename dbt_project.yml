@@ -1,0 +1,5 @@
+name: salesmodels
+version: "1.0"
+profile: salesmodels
+model-paths: ["models"]
+seed-paths: ["seeds"]
