@@ -1,4 +1,3 @@
-@'
 # SalesModels
 
 Watch me build it live: [Youtube video] (https://www.youtube.com/watch?v=EKmohdhd0J8)
@@ -23,4 +22,3 @@ dbt, PostgreSQL
 4. 'dbt build'
 
 Built as a learning project
-'@ | Set-Content README.md
